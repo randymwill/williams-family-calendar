@@ -87,6 +87,14 @@
     "source": "knights-basketball",
     "summary": "DECLINED: IWA Dan Rolfes Practice"
   },
+  "knights-basketball--040b2ef1-87e4-4170-a211-b09cb12952fd": {
+    "dtend": "20261230T193000",
+    "dtstart": "20261230T183000",
+    "fingerprint": "acf2e6ce9238b002d31fe559d3528165017d925c01f3ffe5c7020bb12faf8fd2",
+    "location": "WCA - Westminster Christian Academy - Blue Gym ",
+    "source": "knights-basketball",
+    "summary": "Knights Practice"
+  },
   "knights-basketball--049b81cc-f71e-4af9-be95-c62e9b28d036": {
     "dtend": "20261220T150000",
     "dtstart": "20261220T140000",
@@ -132,6 +140,22 @@
     "dtstart": "20261117T180000",
     "fingerprint": "56cf45330f674876a146a6c6d5429ba1452ef6b8216530ffd2e819053f18d3c8",
     "location": "DeSmet Highschool - 233 North New Ballas Rd. 63141 ",
+    "source": "knights-basketball",
+    "summary": "Knights Practice"
+  },
+  "knights-basketball--2eef5d20-85b5-420f-99b5-cd5564eb1d53": {
+    "dtend": "20261202T193000",
+    "dtstart": "20261202T183000",
+    "fingerprint": "a2c31649e9ec1d19ffad1d58360546d0c9410ea0eefac6d9aa8f9b0c7c4f8746",
+    "location": "WCA - Westminster Christian Academy - Blue Gym ",
+    "source": "knights-basketball",
+    "summary": "Knights Practice"
+  },
+  "knights-basketball--364dc1fd-834b-4ce8-887d-8dd71dc1efb2": {
+    "dtend": "20261229T193000",
+    "dtstart": "20261229T183000",
+    "fingerprint": "06e437fe3ade1d077d28fa2773bda82ea4e181cb17e706fde8af10115dbf4dd5",
+    "location": "De Smet High School 233 N. New Ballas Rd. St. Louis\\, MO 63141 ",
     "source": "knights-basketball",
     "summary": "Knights Practice"
   },
@@ -183,6 +207,14 @@
     "source": "knights-basketball",
     "summary": "Knights Practice"
   },
+  "knights-basketball--7e3e20f4-c3f8-4361-9b59-2b070e0522e0": {
+    "dtend": "20261209T193000",
+    "dtstart": "20261209T183000",
+    "fingerprint": "a2af96d50a6cb44e5dc5fa0e049cd25b99ce1e13228794aac090a322491e9a6c",
+    "location": "WCA - Westminster Christian Academy - Blue Gym ",
+    "source": "knights-basketball",
+    "summary": "Knights Practice"
+  },
   "knights-basketball--864dacb9-d415-45da-9eec-0b4ca76437b5": {
     "dtend": "20261220T150000",
     "dtstart": "20261220T140000",
@@ -190,6 +222,14 @@
     "location": "Fort Zumwalt West High 1251 Turtle Creek Dr.\\, O'Fallon\\, MO 63366 Gym #2",
     "source": "knights-basketball",
     "summary": "Knights Cunningham 3rd Girls vsFort Zumwalt West Black 4th Girls (Rank 4)"
+  },
+  "knights-basketball--8c279c21-56e5-4d20-a99f-a8c990af140e": {
+    "dtend": "20261223T193000",
+    "dtstart": "20261223T183000",
+    "fingerprint": "583fe7d127b78815598d6820815b027aecb722b1ae545fc6a57b944b1b8fa2e9",
+    "location": "WCA - Westminster Christian Academy - Blue Gym ",
+    "source": "knights-basketball",
+    "summary": "Knights Practice"
   },
   "knights-basketball--8fb5444e-e69c-4ab9-8fd5-1440d060d9c6": {
     "dtend": "20260930T203000",
@@ -230,6 +270,14 @@
     "location": "Community Christian Church - 623 Meramec Station Road\\, Ballwin\\, MO 63021 Gym #1",
     "source": "knights-basketball",
     "summary": "Knights Cunningham 3rd Girls @Mavericks 2035 Black 4th Girls (Rank 7)"
+  },
+  "knights-basketball--9f94bc1f-eaed-44f3-b133-3c70715b97c3": {
+    "dtend": "20261222T193000",
+    "dtstart": "20261222T183000",
+    "fingerprint": "55c119cb57dc613373b66097036f62c3ec8cd249a7a29fac2795caff8d5d4c7d",
+    "location": "De Smet High School 233 N. New Ballas Rd. St. Louis\\, MO 63141 ",
+    "source": "knights-basketball",
+    "summary": "Knights Practice"
   },
   "knights-basketball--a35a11b7-b5a8-44de-8bd6-4b16a404f90c": {
     "dtend": "20261111T193000",
@@ -287,6 +335,14 @@
     "source": "knights-basketball",
     "summary": "Knights Cunningham 3rd Girls @Future Grizzlies Young 3rd Girls (Rank 5)"
   },
+  "knights-basketball--b804519a-aff9-48ce-b117-71197b949813": {
+    "dtend": "20261208T193000",
+    "dtstart": "20261208T183000",
+    "fingerprint": "3ccdaf3f2b3962524b9d2cb43d77cdd990551c5280f12aba3b3efbd6d234401a",
+    "location": "De Smet High School 233 N. New Ballas Rd. St. Louis\\, MO 63141 ",
+    "source": "knights-basketball",
+    "summary": "Knights Practice"
+  },
   "knights-basketball--b86c4fab-ae35-4d7d-911b-84858b4a0085": {
     "dtend": "20261012T190000",
     "dtstart": "20261012T180000",
@@ -343,6 +399,14 @@
     "source": "knights-basketball",
     "summary": "KBA 3v3 Games"
   },
+  "knights-basketball--db27fa89-486e-4d60-892f-57feb7c933c2": {
+    "dtend": "20261215T193000",
+    "dtstart": "20261215T183000",
+    "fingerprint": "66857c3bedd3d6aee62e608aa2756783d567e3c54a0a55c67b7900efc0862eb8",
+    "location": "De Smet High School 233 N. New Ballas Rd. St. Louis\\, MO 63141 ",
+    "source": "knights-basketball",
+    "summary": "Knights Practice"
+  },
   "knights-basketball--df589fd9-8f1e-4385-b1dc-8bba3c21be64": {
     "dtend": "20261206T130000",
     "dtstart": "20261206T120000",
@@ -398,6 +462,14 @@
     "location": "Orchard Farm High School Gym 1 ",
     "source": "knights-basketball",
     "summary": "vs Crusaders 4th Girls"
+  },
+  "knights-basketball--f5f46be2-8efd-41a7-a0f6-4737fe12a9f1": {
+    "dtend": "20261216T193000",
+    "dtstart": "20261216T183000",
+    "fingerprint": "31df5585770613ee8b8795f84fd4855088fa6b059c21787551deba5bbf13ce4e",
+    "location": "WCA - Westminster Christian Academy - Blue Gym ",
+    "source": "knights-basketball",
+    "summary": "Knights Practice"
   },
   "knights-basketball--ff5668b5-af4a-4ed9-8a28-53e0a7a035c3": {
     "dtend": "20261005T190000",
