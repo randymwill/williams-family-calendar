@@ -119,14 +119,6 @@
     "source": "knights-basketball",
     "summary": "@ Mavericks 2035 Black 4th Girls"
   },
-  "knights-basketball--70f8f63f-22ec-41f8-9e86-61995c8c53d5": {
-    "dtend": "20261004T100000",
-    "dtstart": "20261004T090000",
-    "fingerprint": "92095ed7d89b217c9f03d7da370574d2dee410ad565511a746045cbd2565cdc0",
-    "location": "PRINCIPIA  13201 Clayton Rd\\,  Town and Country\\, MO 63131 Ct. 2",
-    "source": "knights-basketball",
-    "summary": "KBA League Game vs Dale Robards"
-  },
   "knights-basketball--77ab3b32-de81-49c2-bdc4-9dccbbd444f9": {
     "dtend": "20261104T193000",
     "dtstart": "20261104T180000",
@@ -1238,14 +1230,6 @@
     "location": "1 Soccer Park Rd\\, Fenton\\, MO 63026\\, USA",
     "source": "playmetrics-soccer",
     "summary": "West Ham Practice - SG"
-  },
-  "vetta-soccer--1789740.600565@vetta": {
-    "dtend": "20261120T013000Z",
-    "dtstart": "20261120T004000Z",
-    "fingerprint": "4ba7968ecc5f9b4f1e376e40d89517d10bd531d81e464239310bc1999e80e83f",
-    "location": "Manchester (West County) on Manchester #2 [Upper Field] 150 Enchanted Parkway  St. Louis MO 63021",
-    "source": "vetta-soccer",
-    "summary": "Vetta Soccer - G3 Shamrocks (Bardol) 4 W 5-2 vs G3 Rainbow Unicorns (Cunnngham/Skinner) 3"
   },
   "vetta-soccer--1790542.600565@vetta": {
     "dtend": "20261122T145000Z",
