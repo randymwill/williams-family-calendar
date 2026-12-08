@@ -47,14 +47,6 @@
     "source": "knights-basketball",
     "summary": "Knights Cunningham 3rd Girls vs Hot Shots 3rd Girls (Rank 5)"
   },
-  "knights-basketball--0ff66f11-0efc-4948-baf5-3affe3b26937": {
-    "dtend": "20261007T203000",
-    "dtstart": "20261007T193000",
-    "fingerprint": "9dcfea2987e8f8f787208b089c3404cdd05ee3a7c30f36302e942ce80278e30e",
-    "location": "WCA - Westminster Christian Academy - Blue Gym ",
-    "source": "knights-basketball",
-    "summary": "Knights Practice"
-  },
   "knights-basketball--1967640e-ef38-411f-a1a3-b414cdc5e4fa": {
     "dtend": "20261031T100000",
     "dtstart": "20261031T090000",
@@ -1223,21 +1215,13 @@
     "source": "playmetrics-soccer",
     "summary": "West Ham Practice - SG"
   },
-  "vetta-soccer--1790542.600565@vetta": {
-    "dtend": "20261122T145000Z",
-    "dtstart": "20261122T140000Z",
-    "fingerprint": "daca796c0d48d8732968aa16e47e0c78cf2b8f7ac7d900d891db188d508d976e",
-    "location": "Manchester (West County) on Manchester #2 [Upper Field] 150 Enchanted Parkway  St. Louis MO 63021",
-    "source": "vetta-soccer",
-    "summary": "Vetta Soccer - G3 Sparkle SC (Rhodes) 3 L 1-5 vs G3 Rainbow Unicorns (Cunnngham/Skinner) 3"
-  },
   "vetta-soccer--1790923.600565@vetta": {
     "dtend": "20261206T234000Z",
     "dtstart": "20261206T225000Z",
-    "fingerprint": "004cec04e12ab4b17d80ebb4a233a5e0830c54e33ad5e2137fe36a2d9b78dd67",
+    "fingerprint": "f18d92d9e1d443b122aa31b15f5e9c8daf60adf674538f007be130b89daaf665",
     "location": "Manchester (West County) on Manchester #2 [Upper Field] 150 Enchanted Parkway  St. Louis MO 63021",
     "source": "vetta-soccer",
-    "summary": "Vetta Soccer - G3 SGM Tigers (Schwarz) 5 vs G3 Rainbow Unicorns (Cunnngham/Skinner) 3"
+    "summary": "Vetta Soccer - G3 SGM Tigers (Schwarz) 5 W 5-0 vs G3 Rainbow Unicorns (Cunnngham/Skinner) 3"
   },
   "vetta-soccer--1790991.600565@vetta": {
     "dtend": "20261213T153500Z",
