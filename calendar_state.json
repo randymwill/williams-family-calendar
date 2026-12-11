@@ -191,14 +191,6 @@
     "source": "knights-basketball",
     "summary": "CNR Tournament - Knights 3G Cunningham vs. Knights 3G King"
   },
-  "knights-basketball--a3bfa099-fdfa-4fde-b031-d0b1c3312048": {
-    "dtend": "20261011T100000",
-    "dtstart": "20261011T090000",
-    "fingerprint": "e105dd9fa5554357197591bc7d26dfa9ac3c2e04d1918c3a0f0006ddfa37933d",
-    "location": "PRINCIPIA  13201 Clayton Rd\\,  Town and Country\\, MO 63131 Ct. 2",
-    "source": "knights-basketball",
-    "summary": "DECLINED: KBA League Game - Cunningham vs. King/Hayes"
-  },
   "knights-basketball--a7f5e24c-2234-4af7-bcd9-50da11c9fb59": {
     "dtend": "20261113T200000",
     "dtstart": "20261113T180000",
@@ -319,14 +311,6 @@
     "source": "knights-basketball",
     "summary": "Knights Practice"
   },
-  "knights-basketball--eafbcb77-11e1-48c6-9f8d-7839ff4111d3": {
-    "dtend": "20261011T140000",
-    "dtstart": "20261011T090000",
-    "fingerprint": "cd5b9c822327a96b0a87a076d121ee424d474ff9dda45d2ab9b58cc992da0809",
-    "location": "Principia High School ",
-    "source": "knights-basketball",
-    "summary": "KBA League"
-  },
   "knights-basketball--ed06896c-834e-414d-816d-126b9f0ff611": {
     "dtend": "20261219T150000",
     "dtstart": "20261219T140000",
@@ -390,14 +374,6 @@
     "location": "",
     "source": "mustang-dream-team-volleyball-2026",
     "summary": "Mustang Dream Team @ Chambers (Vball)"
-  },
-  "mustang-dream-team-volleyball-2026--37b76c04-1dbf-47c7-bc9c-155bfd9c8b69": {
-    "dtend": "20260911T001500Z",
-    "dtstart": "20260910T231500Z",
-    "fingerprint": "845b854653453f0f48379142bcc7b689af0adc9be0d05324c5cbcb89bf20fa88",
-    "location": "Parkway South Middle School\\nManchester\\, MO\\, United States",
-    "source": "mustang-dream-team-volleyball-2026",
-    "summary": "Mustang Dream Team Practice (Vball)"
   },
   "mustang-dream-team-volleyball-2026--617d9e34-dedc-4774-8237-4db7fe5bd188": {
     "dtend": "20261031T163000Z",
