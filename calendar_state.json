@@ -231,14 +231,6 @@
     "source": "knights-basketball",
     "summary": "Knights Practice"
   },
-  "knights-basketball--b86c4fab-ae35-4d7d-911b-84858b4a0085": {
-    "dtend": "20261012T190000",
-    "dtstart": "20261012T180000",
-    "fingerprint": "2c02f1474db82d42d8070f077b58e5ee59922f267f08bf525cb15314d0e62cd8",
-    "location": "Principia High School ",
-    "source": "knights-basketball",
-    "summary": "KBA Drills & Skills"
-  },
   "knights-basketball--b9b47873-2d01-48b6-a237-550503a2cae7": {
     "dtend": "20261121T170000",
     "dtstart": "20261121T160000",
@@ -350,14 +342,6 @@
     "location": "",
     "source": "manual",
     "summary": "Pajama Day"
-  },
-  "mustang-dream-team-volleyball-2026--03dd5a17-e142-49a9-aaae-5e42105698b5": {
-    "dtend": "20260912T183000Z",
-    "dtstart": "20260912T173000Z",
-    "fingerprint": "51713a51217767c2bdfdd6848a2ce4fca31c9ba25c3e99bfc25f0fd9daf9d4a2",
-    "location": "17401 Manchester Rd\\nWildwood MO",
-    "source": "mustang-dream-team-volleyball-2026",
-    "summary": "Mustang Dream Team @ Reusch (Vball)"
   },
   "mustang-dream-team-volleyball-2026--14c961d8-95b7-4d65-87e7-9295edef54da": {
     "dtend": "20260925T001500Z",
