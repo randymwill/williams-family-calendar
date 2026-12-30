@@ -71,6 +71,22 @@
     "source": "knights-basketball",
     "summary": "Knights Practice"
   },
+  "knights-basketball--3b3a1ba1-e407-44c5-9ec9-2277ed797b29": {
+    "dtend": "20270117T090000",
+    "dtstart": "20270117T080000",
+    "fingerprint": "b39f886c1347d3a5cc74ba606fb2787ddf840e5b4b28e2a224d974dc473f9b0a",
+    "location": "Beal Center Gym 1 ",
+    "source": "knights-basketball",
+    "summary": "@ Hustle 3rd Girls"
+  },
+  "knights-basketball--3e0b7ff7-1775-4dd3-8b5c-3895d8a65e0d": {
+    "dtend": "20270227T140000",
+    "dtstart": "20270227T130000",
+    "fingerprint": "cead62104a5483024fd1df7262c12f397fc34093eeaca420750b5dc330b70769",
+    "location": "Marilyn Fox Building Gym 1 ",
+    "source": "knights-basketball",
+    "summary": "@ Liberty Red 3rd Girls"
+  },
   "knights-basketball--3fc31e55-b976-4995-bff7-18c252ded814": {
     "dtend": "20261115T140000",
     "dtstart": "20261115T130000",
@@ -94,6 +110,22 @@
     "location": "Community Christian Church Gym 1 ",
     "source": "knights-basketball",
     "summary": "@ Mavericks 2035 Black 4th Girls"
+  },
+  "knights-basketball--6742d002-9806-4830-971e-32be1b9fd210": {
+    "dtend": "20270130T140000",
+    "dtstart": "20270130T130000",
+    "fingerprint": "75096d97400ec3afb1c0052505de4d8e6e60b148afd3d84a1f971bd104eee0cd",
+    "location": "Beal Center Gym 1 ",
+    "source": "knights-basketball",
+    "summary": "@ Dimes 3rd Girls"
+  },
+  "knights-basketball--74a71f74-71d7-4b61-bed0-e578dc7655a8": {
+    "dtend": "20270207T120000",
+    "dtstart": "20270207T110000",
+    "fingerprint": "d0e824c1d67f80243b91f502ea187672253d97433431e80ecdba7c04a7103b4e",
+    "location": "Fort Zumwalt North High Gym 3 ",
+    "source": "knights-basketball",
+    "summary": "@ Fort Zumwalt North 3rd Girls"
   },
   "knights-basketball--77ab3b32-de81-49c2-bdc4-9dccbbd444f9": {
     "dtend": "20261104T193000",
@@ -134,6 +166,14 @@
     "location": "DeSmet Highschool - 233 North New Ballas Rd. 63141 ",
     "source": "knights-basketball",
     "summary": "Knights Practice"
+  },
+  "knights-basketball--97b20db5-0ab2-4633-bc18-0204c69c14f4": {
+    "dtend": "20270228T110000",
+    "dtstart": "20270228T100000",
+    "fingerprint": "de9e8d1bb391a6c3fd6c35f3a0b8b1e491ce341b5d0aec4daa1ac938ff9510a3",
+    "location": "Parkway West Middle Gym 2 ",
+    "source": "knights-basketball",
+    "summary": "vs Lourdes 3rd Girls"
   },
   "knights-basketball--9e4b51e3-718c-44ef-b239-6ec4e38e0413": {
     "dtend": "20261124T193000",
@@ -191,6 +231,14 @@
     "source": "knights-basketball",
     "summary": "@ Hustle 3rd Girls"
   },
+  "knights-basketball--afa59165-9be2-41ec-8ee7-f4feb8051149": {
+    "dtend": "20270124T140000",
+    "dtstart": "20270124T130000",
+    "fingerprint": "f5c69d979623a70bee15bfbf25e4050054a8b5ee0dae3c19c76ef35f94ae3bb0",
+    "location": "St. Charles Boys & Girls Club Gym 1 ",
+    "source": "knights-basketball",
+    "summary": "vs Hoop Troop 3rd Girls"
+  },
   "knights-basketball--b306ede9-fa54-4eca-b80c-5f701dffa4b5": {
     "dtend": "20261219T150000",
     "dtstart": "20261219T140000",
@@ -246,6 +294,22 @@
     "location": "WESTMINISTER Blue Gym  ",
     "source": "knights-basketball",
     "summary": "Knights Practice"
+  },
+  "knights-basketball--e92ddca5-a6ce-4fa8-a89c-b3fa8a8afd1b": {
+    "dtend": "20270109T100000",
+    "dtstart": "20270109T090000",
+    "fingerprint": "798408bdb2c7be0df1e99050e62613ee26f43491bfb38d9b21cef972bc45a622",
+    "location": "St. Charles High School Gym 2 ",
+    "source": "knights-basketball",
+    "summary": "@ Hot Shots 3rd Girls"
+  },
+  "knights-basketball--ea105fa6-f161-4fbb-af33-a7bd33f01139": {
+    "dtend": "20270130T130000",
+    "dtstart": "20270130T120000",
+    "fingerprint": "e9ee3412c5e83a87d4d0bde51aec5b81577813b6631de5647e403ea6fefe0975",
+    "location": "Beal Center Gym 1 ",
+    "source": "knights-basketball",
+    "summary": "@ Future Grizzlies Young 3rd Girls"
   },
   "knights-basketball--ed06896c-834e-414d-816d-126b9f0ff611": {
     "dtend": "20261219T150000",
